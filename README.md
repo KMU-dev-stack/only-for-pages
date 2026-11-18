@@ -12,6 +12,7 @@
 |---|---|---|
 | 온음 (Daytone) | [`daytone/`](https://kmu-dev-stack.github.io/only-for-pages/daytone/) | 이용약관, 개인정보처리방침, 계정 삭제 안내, 보호 페이지, Android QA APK |
 | 메이플 에코 : 블록 매치 퍼즐 | [`mapleeco/`](https://kmu-dev-stack.github.io/only-for-pages/mapleeco/) | 유료 상품 안내 및 청약철회(환불) 기준, 월드 운영정책 |
+| 27학년도 수능 꼬라지 | [`csat27/`](https://kmu-dev-stack.github.io/only-for-pages/csat27/) | 1인칭 웹 게임(PC), 실제 플레이 영상, 사실과 각색 |
 
 ## 온음 (Daytone)
 

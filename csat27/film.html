@@ -1,0 +1,11 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>실제 플레이 · 27학년도 수능 꼬라지</title><link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head>
+<body class="fact-page"><main style="max-width:1120px"><a class="back" href="./">← 게임 표지</a><div class="eyebrow">27학년도 수능 꼬라지 / 수능 전날 완성판 · 실제 플레이</div><h1>단추 한 점의 빛</h1><p>국어 한 교시를 실제 속도로 플레이한 화면과 게임 음향이다. 예비령과 본령, 걸으며 지켜보기, 멀리서 확대한 오페라글라스, 삑삑거리는 전파 탐지기, 버티며 떠넘기는 학생을 앞문 정식 감독관에게 넘겨 별도 장소로 보내는 장면, 종료 10분 전, 종료령과 본부 확인 결과까지 담았다. 4열 6행 좌석 배치는 창작이다.</p>
+<video controls playsinline preload="metadata" poster="classroom.jpg"><source src="play.mp4" type="video/mp4"><track kind="chapters" src="film.vtt" srclang="ko" label="장면">이 브라우저에서 바로 재생할 수 없습니다.</video>
+<nav class="inline-tools" aria-label="영상 장면 바로가기" id="chapters"></nav>
+<p><a href="play.mp4">MP4 직접 열기</a> &nbsp;·&nbsp; <a href="classroom.jpg">24석 교실 전경</a> &nbsp;·&nbsp; <a href="prop.jpg">오페라글라스로 확대한 화면</a></p>
+<p><a href="./">새 배치로 플레이</a> &nbsp;·&nbsp; <a href="facts.html">고증과 각색</a></p></main>
+<script>
+const film=document.querySelector('video'),chap=document.querySelector('track'),nav=document.querySelector('#chapters');
+function chapters(){nav.replaceChildren();for(const cue of Array.from(chap.track.cues||[])){const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=Math.floor(cue.startTime/60)+':'+String(Math.floor(cue.startTime)%60).padStart(2,'0')+' '+cue.text;b.onclick=()=>{film.currentTime=cue.startTime;film.play().catch(()=>{});};nav.append(b);}}
+chap.addEventListener('load',chapters);chap.track.mode='hidden';chapters();
+</script></body></html>
